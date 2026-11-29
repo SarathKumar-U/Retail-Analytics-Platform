@@ -99,6 +99,12 @@ Sarath Kumar
 
 ---
 
+### Download Interactive Power BI Report
+
+[Download the Power BI Dashboard (.pbix)](reports/report.pbix)
+
+Open the downloaded file using **Microsoft Power BI Desktop** to explore the interactive dashboard, filters and visualizations.
+
 ## Installation & Setup
 
 ### 1. Clone the Repository
