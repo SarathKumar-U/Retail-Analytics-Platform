@@ -108,59 +108,10 @@ git clone https://github.com/SarathKumar-U/Retail-Analytics-Platform.git
 cd Retail-Analytics-Platform
 ```
 
-### 2. Create a Virtual Environment
+### 2. Create and Activate Virtual Environment
 
 ```bash
 python -m venv .venv
-```
-
-### 3. Activate the Environment
-
-Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-### 4. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the Python Scripts
-
-Run the scripts from the project root directory:
-
-```bash
-python src/inspect_dataset.py
-python src/clean_dataset.py
-python src/data_quality_check.py
-python src/eda_analysis.py
-```
-
-**Note:** Obtain the original Sample Superstore dataset separately and place it in the appropriate `data/raw/` folder before running scripts that require it. Check each script for its expected input path.
-
-## Project Setup & Execution
-
-Follow these steps to run the project locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/SarathKumar-U/Retail-Analytics-Platform.git
-cd Retail-Analytics-Platform
-```
-
-### 2. Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows:
-
-```bash
 .venv\Scripts\activate
 ```
 
@@ -172,17 +123,15 @@ pip install -r requirements.txt
 
 ### 4. Add the Dataset
 
-Download the Sample Superstore dataset and place the original CSV file here:
+Download the Sample Superstore dataset and place the original CSV file at:
 
-```text
-data/raw/Sample - Superstore.csv
-```
+`data/raw/Sample - Superstore.csv`
 
-The `data/raw/` and `data/processed/` folders are excluded from Git. Create them locally if they do not exist.
+Create the `data/raw/` and `data/processed/` folders locally if they do not exist. Dataset files are excluded from this repository.
 
-### 5. Run the Data Pipeline
+### 5. Run the Project Pipeline
 
-Execute these scripts in order:
+Run these commands in order:
 
 ```bash
 python src/inspect_dataset.py
@@ -194,11 +143,8 @@ python src/load_sqlite.py
 python src/run_sql_analysis.py
 ```
 
-This pipeline inspects, cleans and validates the dataset, performs exploratory analysis, creates the SQLite database and executes SQL business analyses.
-
 ### 6. Explore the Power BI Dashboard
 
-Open the Power BI report in Power BI Desktop to explore the interactive dashboard.
+Open the `.pbix` report in Power BI Desktop to explore the interactive dashboard.
 
-**Note:** The Power BI `.pbix` file and dataset are not currently included in this repository.
-
+**Note:** The dataset, SQLite database and Power BI report are not currently included in this repository.
