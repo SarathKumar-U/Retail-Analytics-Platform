@@ -141,5 +141,64 @@ python src/eda_analysis.py
 
 **Note:** Obtain the original Sample Superstore dataset separately and place it in the appropriate `data/raw/` folder before running scripts that require it. Check each script for its expected input path.
 
+## Project Setup & Execution
 
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/SarathKumar-U/Retail-Analytics-Platform.git
+cd Retail-Analytics-Platform
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Add the Dataset
+
+Download the Sample Superstore dataset and place the original CSV file here:
+
+```text
+data/raw/Sample - Superstore.csv
+```
+
+The `data/raw/` and `data/processed/` folders are excluded from Git. Create them locally if they do not exist.
+
+### 5. Run the Data Pipeline
+
+Execute these scripts in order:
+
+```bash
+python src/inspect_dataset.py
+python src/clean_dataset.py
+python src/data_quality_check.py
+python src/validate_data_types.py
+python src/eda_analysis.py
+python src/load_sqlite.py
+python src/run_sql_analysis.py
+```
+
+This pipeline inspects, cleans and validates the dataset, performs exploratory analysis, creates the SQLite database and executes SQL business analyses.
+
+### 6. Explore the Power BI Dashboard
+
+Open the Power BI report in Power BI Desktop to explore the interactive dashboard.
+
+**Note:** The Power BI `.pbix` file and dataset are not currently included in this repository.
 
