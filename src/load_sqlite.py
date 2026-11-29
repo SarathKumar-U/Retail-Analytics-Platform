@@ -3,7 +3,10 @@ import sqlite3
 import os
 
 # Load cleaned dataset
-df = pd.read_csv("data/processed/superstore_cleaned.csv")
+df = pd.read_csv(
+    "data/processed/superstore_cleaned.csv",
+    dtype={"Postal Code": str}
+)
 
 # Create database folder
 os.makedirs("data/database", exist_ok=True)

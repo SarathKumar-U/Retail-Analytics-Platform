@@ -1,10 +1,10 @@
 
 import pandas as pd
 
-# Load original dataset
+# Load cleaned dataset
 df = pd.read_csv(
-    "data/raw/Sample - Superstore.csv",
-    encoding="latin-1"
+    "data/processed/superstore_cleaned.csv",
+    dtype={"Postal Code": str}
 )
 
 print("\n1. MISSING VALUES")

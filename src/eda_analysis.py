@@ -2,7 +2,10 @@
 import pandas as pd
 
 # STEP 1: Load cleaned dataset
-df = pd.read_csv("data/processed/superstore_cleaned.csv")
+df = pd.read_csv(
+    "data/processed/superstore_cleaned.csv",
+    dtype={"Postal Code": str}
+)
 
 df["Order Date"] = pd.to_datetime(df["Order Date"])
 df["Ship Date"] = pd.to_datetime(df["Ship Date"])

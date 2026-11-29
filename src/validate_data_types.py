@@ -3,8 +3,8 @@ import pandas as pd
 
 # Load original dataset
 df = pd.read_csv(
-    "data/raw/Sample - Superstore.csv",
-    encoding="latin1"
+    "data/processed/superstore_cleaned.csv",
+    dtype={"Postal Code": str}
 )
 
 print("1. DATE VALIDATION")
@@ -36,7 +36,7 @@ print(df["Postal Code"].head(10).to_list())
 
 print(
     "\nPostal codes with fewer than 5 digits:",
-    (df["Postal Code"] < 10000).sum()
+    (df["Postal Code"].str.len() < 5).sum()
 )
 
 print("\n4. COUNTRY VALIDATION")
