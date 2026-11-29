@@ -15,7 +15,7 @@ An end-to-end retail sales analytics project focused on analyzing sales, profit,
 - `src/` - Python scripts for data inspection, cleaning, and analysis.
 - `sql/` - SQL queries for business analysis.
 - `data/` - Local datasets and database files (not included in this repository).
-- `reports/` - Power BI reports (not included in this repository).
+- `reports/` - Interactive Power BI dashboard report (`report.pbix`).
 
 ## Key Objectives
 - Clean and validate retail sales data.
