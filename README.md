@@ -97,3 +97,49 @@ Sarath Kumar
 ![Customer and Discount Analysis](screenshots/customer-discount-analysis.png)
 
 
+---
+
+## Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/SarathKumar-U/Retail-Analytics-Platform.git
+cd Retail-Analytics-Platform
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the Environment
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the Python Scripts
+
+Run the scripts from the project root directory:
+
+```bash
+python src/inspect_dataset.py
+python src/clean_dataset.py
+python src/data_quality_check.py
+python src/eda_analysis.py
+```
+
+**Note:** Obtain the original Sample Superstore dataset separately and place it in the appropriate `data/raw/` folder before running scripts that require it. Check each script for its expected input path.
+
+
+
