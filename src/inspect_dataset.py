@@ -11,7 +11,7 @@ file_path = "data/raw/Sample - Superstore.csv"
 
 df = pd.read_csv(
     file_path,
-    encoding="latin-1"
+    encoding="latin1"
 )
 
 # STEP 2: Display first five records
@@ -24,7 +24,8 @@ print(df.tail())
 
 # STEP 4: Display dataset dimensions
 print("\n--- DATASET DIMENSIONS ---")
-print("Rows and columns:", df.shape)
+print("Rows:", df.shape[0])
+print("Columns:", df.shape[1])
 
 # STEP 5: Display column names
 print("\n--- COLUMN NAMES ---")
@@ -41,5 +42,18 @@ df.info()
 # STEP 8: Display statistical summary
 print("\n--- STATISTICAL SUMMARY ---")
 print(df.describe())
+
+# STEP 9: Missing-value analysis
+print("\n--- MISSING VALUE ANALYSIS ---")
+print(df.isnull().sum())
+print("Total missing values:", df.isnull().sum().sum())
+
+# STEP 10: Duplicate analysis
+print("\n--- DUPLICATE ANALYSIS ---")
+print("Duplicate rows:", df.duplicated().sum())
+
+# STEP 11: Unique-value analysis
+print("\n--- UNIQUE VALUES PER COLUMN ---")
+print(df.nunique())
 
 print("\nDATASET INSPECTION COMPLETED!")

@@ -1,6 +1,7 @@
 
 # Python virtual environments
 .venv/
+.venv_backup/
 venv/
 env/
 
@@ -18,12 +19,13 @@ data/database/
 *.sqlite
 *.sqlite3
 
-# Datasets - temporarily exclude until licensing is confirmed
+# Datasets
 data/raw/
 data/processed/
 
-# Power BI - temporarily exclude until privacy is checked
+# Power BI reports
 *.pbix
+!reports/retail_analytics_dashboard.pbix
 
 # Secrets
 .env

@@ -1,10 +1,13 @@
-
 # Retail Analytics Platform
 
 ## Project Overview
-An end-to-end retail sales analytics project focused on analyzing sales, profit, customers, products, and regional business performance.
+
+An end-to-end retail sales analytics project focused on analyzing sales, profitability, customer segments, products, discounts, and regional business performance.
+
+The project uses Python, Pandas, SQL, SQLite, and Microsoft Power BI to transform raw retail data into meaningful business insights and interactive dashboards.
 
 ## Technologies Used
+
 - Python
 - Pandas
 - SQL
@@ -12,22 +15,49 @@ An end-to-end retail sales analytics project focused on analyzing sales, profit,
 - Microsoft Power BI
 
 ## Project Structure
-- `src/` - Python scripts for data inspection, cleaning, and analysis.
-- `sql/` - SQL queries for business analysis.
-- `data/` - Local datasets and database files (not included in this repository).
-- `reports/` - Interactive Power BI dashboard report (`report.pbix`).
+
+```text
+Retail-Analytics-Platform/
+│
+├── data/
+│   ├── raw/                 # Original dataset (not included)
+│   ├── processed/           # Cleaned dataset (not included)
+│   └── database/            # SQLite database (not included)
+│
+├── src/
+│   ├── inspect_dataset.py
+│   ├── investigate_postal_codes.py
+│   ├── clean_dataset.py
+│   ├── data_quality_check.py
+│   ├── validate_data_types.py
+│   ├── eda_analysis.py
+│   ├── load_sqlite.py
+│   └── run_sql_analysis.py
+│
+├── sql/
+│   └── retail_analysis.sql
+│
+├── reports/
+│   └── retail_analytics_dashboard.pbix
+│
+├── screenshots/
+│   ├── executive-overview.png
+│   ├── product-regional-analysis.png
+│   └── customer-discount-analysis.png
+│
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
 
 ## Key Objectives
-- Clean and validate retail sales data.
-- Perform exploratory data analysis.
+
+- Inspect, clean, and validate retail sales data.
+- Perform exploratory data analysis using Python and Pandas.
 - Analyze business performance using SQL.
-- Build interactive Power BI dashboards.
-
-## Author
-Sarath Kumar
-
-
----
+- Store and query structured data using SQLite.
+- Develop interactive Power BI dashboards.
+- Identify sales trends, profitability patterns, and business opportunities.
 
 ## Project Results
 
@@ -38,11 +68,21 @@ Sarath Kumar
 | Total Records | 9,994 |
 | Total Orders | 5,009 |
 | Total Customers | 793 |
-| Total Sales | $2.30M |
-| Total Profit | $286K |
+| Total Sales | $2,297,200.86 |
+| Total Profit | $286,397.02 |
+| Total Quantity Sold | 37,873 |
 | Profit Margin | 12.47% |
 
-### Dashboard Pages
+### Key Business Insights
+
+- Technology generates the highest total profit among the three product categories.
+- The West region leads in both sales and profit.
+- Furniture generates substantial sales but comparatively low profit.
+- Tables are a loss-making sub-category.
+- Higher discount levels are associated with negative average profits in this dataset.
+- The Cubify CubeX 3D Printer Double Head Print is the highest loss-making product.
+
+### Power BI Dashboard Pages
 
 **1. Executive Overview**
 - Monthly Sales Trend
@@ -72,8 +112,6 @@ Sarath Kumar
 | Furniture | $741,999.80 | $18,451.27 |
 | Office Supplies | $719,047.03 | $122,490.80 |
 
----
-
 ## Skills Demonstrated
 
 - Data Cleaning and Validation
@@ -81,76 +119,82 @@ Sarath Kumar
 - Python Data Analysis using Pandas
 - SQL Queries and Business Analysis
 - SQLite Database Management
+- Data Quality Checks
+- Business Intelligence
 - Interactive Dashboard Development using Power BI
-
----
 
 ## Power BI Dashboard Screenshots
 
 ### 1. Executive Overview
+
 ![Executive Overview](screenshots/executive-overview.png)
 
 ### 2. Product & Regional Analysis
+
 ![Product and Regional Analysis](screenshots/product-regional-analysis.png)
 
 ### 3. Customer & Discount Analysis
-![Customer and Discount Analysis](screenshots/customer-discount-analysis.png)
 
+![Customer and Discount Analysis](screenshots/customer-discount-analysis.png)
 
 ---
 
-### Download Interactive Power BI Report
+## Download Interactive Power BI Report
 
-[Download the Power BI Dashboard (.pbix)](reports/report.pbix)
+[Download the Power BI Dashboard (.pbix)](reports/retail_analytics_dashboard.pbix)
 
-Open the downloaded file using **Microsoft Power BI Desktop** to explore the interactive dashboard, filters and visualizations.
+Open the downloaded file using **Microsoft Power BI Desktop** to explore the interactive dashboard, filters, and visualizations.
 
 ## Installation & Setup
 
 ### 1. Clone the Repository
 
-```bash
+```powershell
 git clone https://github.com/SarathKumar-U/Retail-Analytics-Platform.git
 cd Retail-Analytics-Platform
 ```
 
-### 2. Create and Activate Virtual Environment
+### 2. Create a Virtual Environment
 
-```bash
+```powershell
 python -m venv .venv
-.venv\Scripts\activate
 ```
 
 ### 3. Install Dependencies
 
-```bash
-pip install -r requirements.txt
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 ### 4. Add the Dataset
 
 Download the Sample Superstore dataset and place the original CSV file at:
 
-`data/raw/Sample - Superstore.csv`
+```text
+data/raw/Sample - Superstore.csv
+```
 
-Create the `data/raw/` and `data/processed/` folders locally if they do not exist. Dataset files are excluded from this repository.
+Create the `data/raw/` and `data/processed/` folders locally if they do not exist.
+
+The original dataset, cleaned dataset, and SQLite database are excluded from this repository.
 
 ### 5. Run the Project Pipeline
 
-Run these commands in order:
+Run these commands in order from the project root directory:
 
-```bash
-python src/inspect_dataset.py
-python src/clean_dataset.py
-python src/data_quality_check.py
-python src/validate_data_types.py
-python src/eda_analysis.py
-python src/load_sqlite.py
-python src/run_sql_analysis.py
+```powershell
+.\.venv\Scripts\python.exe src\inspect_dataset.py
+.\.venv\Scripts\python.exe src\investigate_postal_codes.py
+.\.venv\Scripts\python.exe src\clean_dataset.py
+.\.venv\Scripts\python.exe src\data_quality_check.py
+.\.venv\Scripts\python.exe src\validate_data_types.py
+.\.venv\Scripts\python.exe src\eda_analysis.py
+.\.venv\Scripts\python.exe src\load_sqlite.py
+.\.venv\Scripts\python.exe src\run_sql_analysis.py
 ```
 
 ### 6. Explore the Power BI Dashboard
 
-Open the `.pbix` report in Power BI Desktop to explore the interactive dashboard.
+Open `reports/retail_analytics_dashboard.pbix` using Microsoft Power BI Desktop to explore the interactive dashboard.
 
-**Note:** The dataset, SQLite database and Power BI report are not currently included in this repository.
+**Note:** The original dataset, processed dataset, and SQLite database are excluded from this repository. The interactive Power BI dashboard and its screenshots are included.
